@@ -5,8 +5,8 @@
 Database currently contains:
 
 - Artists : 239
-- Sculpts : 3086
-- Colorways : 70372
+- Sculpts : 3087
+- Colorways : 70406
 
 CSV/JSON database of artisan keycaps based on : [https://keycap.info/](https://keycap.info/)
 
